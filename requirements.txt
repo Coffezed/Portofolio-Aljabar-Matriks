@@ -1,4 +1,0 @@
-Install:
-streamlit
-pandas
-numpy
