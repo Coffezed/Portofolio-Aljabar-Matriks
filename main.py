@@ -394,7 +394,10 @@ else:
     st.header("Referensi")
     st.markdown(
         """
-        * H. Anton and C. Rorres, Elementary Linear Algebra, 11th ed. Hoboken, NJ, USA: Wiley, 2014.
-        * G. Strang, Introduction to Linear Algebra, 5th ed. Wellesley, MA, USA: Wellesley-Cambridge Press, 2016.
+        1. C. K. Alexander and M. N. O. Sadiku, Fundamentals of Electric Circuits, 6th ed. New York, NY, USA: McGraw-Hill Education, 2017.
+        2. H. Anton and C. Rorres, Elementary Linear Algebra, 11th ed. Hoboken, NJ, USA: Wiley, 2014.
+        3. G. Strang, Introduction to Linear Algebra, 5th ed. Wellesley, MA, USA: Wellesley-Cambridge Press, 2016.
+        4. D. C. Lay, S. R. Lay, and J. J. McDonald, Linear Algebra and Its Applications, 5th ed. Boston, MA, USA: Pearson, 2016.
+        5. Y. Saad, Iterative Methods for Sparse Linear Systems, 2nd ed. Philadelphia, PA, USA: SIAM, 2003.
         """
     )
